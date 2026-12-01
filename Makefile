@@ -51,6 +51,10 @@ seed: mongo ## Seed the database (loads kviz1..kviz5)
 	@echo "🌱 Seeding database..."
 	cd $(BACKEND_DIR) && npm run seed
 
+.PHONY: seed-v2
+seed-v2: mongo ## Seed v2 quizzes + admin for the new frontend
+	cd $(BACKEND_DIR) && npm run seed:v2
+
 # ── Run: backend ─────────────────────────────────────────────────────────────
 .PHONY: backend run-backend dev-backend
 backend: run-backend ## Alias for run-backend

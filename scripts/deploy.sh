@@ -34,6 +34,17 @@ if changed backend/seeds backend/quiz_models.js; then
   (cd backend && npm run seed)
 fi
 
+# v2 quizzes for the new frontend: only adds quizzes whose slug is missing, never overwrites admin edits
+(cd backend && npm run seed:v2)
+
+# Frontend runtime config (.env.local is git-ignored and survives deploys).
+# The new frontend reads data through the Express API; add the defaults once if missing.
+FRONT_ENV=frontend/.env.local
+BACK_PORT=$(grep '^PORT=' backend/.env 2>/dev/null | cut -d= -f2 || true)
+touch "$FRONT_ENV"
+grep -q '^BACKEND=' "$FRONT_ENV" || echo "BACKEND=express" >> "$FRONT_ENV"
+grep -q '^BACKEND_URL=' "$FRONT_ENV" || echo "BACKEND_URL=http://127.0.0.1:${BACK_PORT:-5000}" >> "$FRONT_ENV"
+
 # Frontend: install + production build
 if changed frontend/package.json frontend/package-lock.json || [ ! -d frontend/node_modules ]; then
   (cd frontend && npm ci)

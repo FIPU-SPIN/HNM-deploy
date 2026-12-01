@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Markup copied verbatim from the original naglasci.unipu.hr frontend.
+    "src/legacy/pages/**",
+    "src/legacy/*.js",
+    "src/app/(site)/**/page.js",
   ]),
 ]);
 

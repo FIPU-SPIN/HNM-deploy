@@ -24,8 +24,14 @@ services:
     container_name: accent-frontend
     ports:
       - "3000:3000"
+    environment:
+      BACKEND: express
+      BACKEND_URL: http://backend:5000
+    volumes:
+      - frontend_uploads:/app/data/uploads
     depends_on:
       - backend
 
 volumes:
   mongo_data:
+  frontend_uploads:

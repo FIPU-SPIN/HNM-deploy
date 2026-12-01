@@ -40,9 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Trajno blokiranje duplog frontend outputa i dubokih .next mapa
-**/frontend/frontend/
-**/.next/
-**/*.js.map
-# allow committing the example env template
+# local database and uploads
+/data
 !.env.example
