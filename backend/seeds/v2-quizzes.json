@@ -1,0 +1,1486 @@
+[
+ {
+  "legacyId": "kviz1",
+  "slug": "naglasni-sustav",
+  "title": "Koji je moj naglasni sustav?",
+  "description": "Odredite narječje i regiju koji su obilježili Vaš govor te otkrijte kojim naglasnim sustavom govorite.",
+  "image": "/assets/images/stosveznam.jpg",
+  "lessonPath": "/stosveznam",
+  "published": true,
+  "requiresLogin": true,
+  "instantFeedback": true,
+  "position": 0,
+  "questions": [
+   {
+    "id": "intro0",
+    "title": "Koji je moj naglasni sustav?",
+    "prompt": "Odredite narječje koje je obilježilo Vaš govor. Pronađite na karti mjesto Vašega najdužeg boravka i školovanja.",
+    "image": "/assets/images/karta-narjecja.png",
+    "voices": [],
+    "explanation": "",
+    "type": "intro",
+    "note": "čakavsko narječje = zelena boja; kajkavsko narječje = plava boja; štokavsko narječje = žuta boja"
+   },
+   {
+    "id": "q1a",
+    "title": "",
+    "prompt": "Mjesto u kojemu sam najduže boravio/boravila pripada ______ narječju.",
+    "image": "",
+    "voices": [],
+    "explanation": "Kajkavsko – sjever, čakavsko – zapad i jug, štokavsko – istok i jug.",
+    "type": "single",
+    "options": [
+     "kajkavskom",
+     "čakavskom",
+     "štokavskom"
+    ],
+    "correct": null
+   },
+   {
+    "id": "q1b",
+    "title": "",
+    "prompt": "Govor mojih roditelja/staratelja pripada ______ narječju.",
+    "image": "",
+    "voices": [],
+    "explanation": "Ako je različito, Vaš naglasni sustav može biti mješovit.",
+    "type": "single",
+    "options": [
+     "istom",
+     "različitom"
+    ],
+    "correct": null
+   },
+   {
+    "id": "q2",
+    "title": "",
+    "prompt": "Moje mjesto najdužega boravka pripada _________________ regiji.",
+    "image": "",
+    "voices": [],
+    "explanation": "U zapadnoj regiji dominantno je čakavsko narječje te udarni naglasni sustav urbanih sredina i visinski naglasni sustav mjesnih govora. U sjevernoj regiji dominantno je kajkavsko narječje te udarni naglasni sustav urbanih sredina i visinski naglasni sustav mjesnih govora. U istočnoj regiji dominantno je štokavsko narječje te visinski naglasni sustav. U južnoj regiji dominantno je štokavsko narječje koje je u kontaktu s čakavskim te visinski naglasni sustav. Ovisno o podrijetlu Vaših roditelja ili staratelja, o migracijama tijekom života, o stupnju obrazovanja ili opsegu obrazovanja u smislu izgovorne norme, Vaš se naglasni sustav može dijelom i razlikovati od onoga koji je specifičan za regiju iz koje dolazite. Tada je Vaš polazni sustav miješani ili prijelazni.",
+    "type": "single",
+    "options": [
+     "zapadnoj",
+     "sjevernoj",
+     "južnoj",
+     "istočnoj"
+    ],
+    "correct": null
+   },
+   {
+    "id": "q3a",
+    "title": "",
+    "prompt": "Poslušajte rečenice Ponovo je zasjalo sunce. Nakon kiše pojavi se duga. Iz koje regije dolazi govornik 1?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj govornika 1",
+      "src": "/audio/1-1-2a.wav"
+     }
+    ],
+    "explanation": "Govornik 1 dolazi iz zapadne Hrvatske (Pula).",
+    "type": "single",
+    "options": [
+     "sjeverna Hrvatska",
+     "zapadna Hrvatska",
+     "južna Hrvatska",
+     "istočna Hrvatska"
+    ],
+    "correct": "zapadna Hrvatska"
+   },
+   {
+    "id": "q3b",
+    "title": "",
+    "prompt": "Poslušajte rečenice Ponovo je zasjalo sunce. Nakon kiše pojavi se duga. Iz koje regije dolazi govornik 2?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj govornika 2",
+      "src": "/audio/1-1-2b.wav"
+     }
+    ],
+    "explanation": "Govornik 2 dolazi iz sjeverne Hrvatske (Zagreb).",
+    "type": "single",
+    "options": [
+     "sjeverna Hrvatska",
+     "zapadna Hrvatska",
+     "južna Hrvatska",
+     "istočna Hrvatska"
+    ],
+    "correct": "sjeverna Hrvatska"
+   },
+   {
+    "id": "q3c",
+    "title": "",
+    "prompt": "Poslušajte rečenice Ponovo je zasjalo sunce. Nakon kiše pojavi se duga. Iz koje regije dolazi govornica 3?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj govornicu 3",
+      "src": "/audio/1-1-2c.wav"
+     }
+    ],
+    "explanation": "Govornica 3 dolazi iz istočne Hrvatske (Osijek).",
+    "type": "single",
+    "options": [
+     "sjeverna Hrvatska",
+     "zapadna Hrvatska",
+     "južna Hrvatska",
+     "istočna Hrvatska"
+    ],
+    "correct": "istočna Hrvatska"
+   },
+   {
+    "id": "q3d",
+    "title": "",
+    "prompt": "Poslušajte rečenice Ponovo je zasjalo sunce. Nakon kiše pojavi se duga. Iz koje regije dolazi govornica 4?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj govornicu 4",
+      "src": "/audio/1-1-2d.wav"
+     }
+    ],
+    "explanation": "Govornica 4 dolazi iz južne Hrvatske (Dubrovnik). Govornici iz Dubrovnika i Osijeka u govoru imaju četiri naglaska, a govornici iz Pule i Zagreba najčešće jedan.",
+    "type": "single",
+    "options": [
+     "sjeverna Hrvatska",
+     "zapadna Hrvatska",
+     "južna Hrvatska",
+     "istočna Hrvatska"
+    ],
+    "correct": "južna Hrvatska"
+   },
+   {
+    "id": "q4",
+    "title": "",
+    "prompt": "Je li Vaš govor, kada se trudite izgovarati standardno, sličniji govorniku 1 ili govorniku 2?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Govornik 1",
+      "src": "/audio/1-1-4a.wav"
+     },
+     {
+      "label": "Govornik 2",
+      "src": "/audio/1-1-4b.wav"
+     }
+    ],
+    "explanation": "Prvi govornik, spiker, riječi je izgovorio standardno, s četiri naglaska i gdje je potrebno sa zanaglasnom dužinom. Drugi govornik, porijeklom iz Pule, riječi je izgovorio s jednim udarnim naglaskom, bez razlike u trajanju dugih i kratkih naglasaka, bez razlike u tonu uzlaznih i silaznih naglasaka te bez zanaglasne dužine. U nekim se riječima drugi govornik razlikuje od prvoga i po izgovoru mjesta naglaska.",
+    "type": "single",
+    "options": [
+     "Govorniku 1",
+     "Govorniku 2"
+    ],
+    "correct": null
+   },
+   {
+    "id": "q5",
+    "title": "",
+    "prompt": "Poslušajte primjere i na sljedećoj stranici kviza odredite svoj naglasni sustav.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Primjer 1",
+      "src": "/audio/1-1-2a.wav"
+     },
+     {
+      "label": "Primjer 2",
+      "src": "/audio/1-1-2b.wav"
+     },
+     {
+      "label": "Primjer 3",
+      "src": "/audio/1-1-2c.wav"
+     },
+     {
+      "label": "Primjer 4",
+      "src": "/audio/1-1-2d.wav"
+     }
+    ],
+    "explanation": "",
+    "type": "listen"
+   },
+   {
+    "id": "q5_1",
+    "title": "",
+    "prompt": "Moj je naglasni sustav __________.",
+    "image": "",
+    "voices": [],
+    "explanation": "Na području štokavskoga narječja ostvaruje se primarno visinski naglasni sustav, a na području čakavskoga i kajkavskoga narječja visinski i udarni naglasni sustav. Kada analiziramo urbanolekte većih gradova na području čakavskoga narječja zapadne Hrvatske i na području kajkavskoga narječja, sjeverne Hrvatske, čujemo pretežito udarni naglasni sustav.",
+    "type": "single",
+    "options": [
+     "udarni",
+     "visinski",
+     "miješani"
+    ],
+    "correct": null
+   },
+   {
+    "id": "q6",
+    "title": "",
+    "prompt": "Poslušajte izgovor rečenice Nakon kiše pojavi se duga u izvedbi dviju govornica iz visinskoga naglasnog sustava i dviju govornica iz udarnoga sustava.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Osijek",
+      "src": "/audio/1-1-5a.wav"
+     },
+     {
+      "label": "Split",
+      "src": "/audio/1-1-5b.wav"
+     },
+     {
+      "label": "Rijeka",
+      "src": "/audio/1-1-5c.wav"
+     },
+     {
+      "label": "Pula",
+      "src": "/audio/1-1-5d.wav"
+     }
+    ],
+    "explanation": "",
+    "type": "listen"
+   },
+   {
+    "id": "q6_1",
+    "title": "",
+    "prompt": "U kojim se gradovima govori visinskim naglasnim sustavom?",
+    "image": "",
+    "voices": [],
+    "explanation": "U govoru govornica iz Osijeka i Splita čuju se uzlazni naglasci, primjerice u riječima priručnik i duga, a kod govornica iz Rijeke i Pule sve su riječi izgovorene jednim, udarnim naglaskom. Ako ste prethodno odgovorili da je Vaš naglasni sustav udarni, tada je Vaš izgovor sličniji govornicama iz Rijeke i Pule, a ako ste odgovorili da je Vaš izgovor visinski, tada je Vaš izgovor sličniji govornicama iz Osijeka ili Splita s obzirom na naglasak riječi.",
+    "type": "multi",
+    "options": [
+     "Osijek",
+     "Split",
+     "Rijeka",
+     "Pula"
+    ],
+    "correct": [
+     "Osijek",
+     "Split"
+    ]
+   },
+   {
+    "id": "q7",
+    "title": "",
+    "prompt": "Poslušajte tri izgovora iste rečenice.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Izgovor 1",
+      "src": "/audio/1-1-6a.wav"
+     },
+     {
+      "label": "Izgovor 2",
+      "src": "/audio/1-1-6b.wav"
+     },
+     {
+      "label": "Izgovor 3",
+      "src": "/audio/1-1-6c.wav"
+     }
+    ],
+    "explanation": "",
+    "type": "listen"
+   },
+   {
+    "id": "q7_1",
+    "title": "",
+    "prompt": "Koji od triju izgovora smatrate 'običnim', 'češćim'?",
+    "image": "",
+    "voices": [],
+    "explanation": "Sve rečenice u prethodnoj vježbi izgovorila je spikerica. Izgovor 1 oprimjeruje govor s naglascima i dužinama koji su propisani u normativnim priručnicima te ilustrira visoki varijetet. Izgovor 2 oprimjeruje govor s ponešto izmijenjenim raspodjelnim pravilima i gotovo dokinutom zanaglasnom dužinom te ilustrira neutralni (prihvatljiv i prihvaćen) varijetet. Izgovor 3 oprimjeruje govor s udarnim naglaskom i mjestima naglaska kojima ilustriramo niski varijetet. I Vaš će se izgovor vjerojatno razlikovati ovisno o komunikacijskoj situaciji, mjestu na kojemu govorite. Izgovor 2 smatra se neutralnijim, običnijim standardom, s obzirom na mjesto naglaska, u sociofonetskim istraživanjima.",
+    "type": "single",
+    "options": [
+     "Izgovor 1",
+     "Izgovor 2",
+     "Izgovor 3"
+    ],
+    "correct": "Izgovor 2"
+   },
+   {
+    "id": "q7_2",
+    "title": "",
+    "prompt": "Koji izgovor percipirate kao 'visoki stil', 'naučen', 'akademski'?",
+    "image": "",
+    "voices": [],
+    "explanation": "Iako se Izgovor 1 smatra visokim i biranijim stilom, mnoga ga danas doživljavaju zastarjelim ili regionalno obilježenim (ovisno o podrijetlu i dobi onoga tko procjenjuje izgovore). Ovaj bi izgovor mogao biti najbliži onima iz južne regije (zbog izgovora posuđenice televizija).",
+    "type": "single",
+    "options": [
+     "Izgovor 1",
+     "Izgovor 2",
+     "Izgovor 3"
+    ],
+    "correct": "Izgovor 1"
+   },
+   {
+    "id": "q7_3",
+    "title": "",
+    "prompt": "Koji izgovor smatrate 'razgovornim', 'zagrebačkim'?",
+    "image": "",
+    "voices": [],
+    "explanation": "Ako ste takvim procijenili izgovor 3, to znači da ste tijekom školovanja stekli temeljna znanja o značajkama standardnoga izgovora te da možete prepoznavati izgovor koji nije normiran.",
+    "type": "single",
+    "options": [
+     "Izgovor 1",
+     "Izgovor 2",
+     "Izgovor 3"
+    ],
+    "correct": "Izgovor 3"
+   },
+   {
+    "id": "q7_4",
+    "title": "",
+    "prompt": "Je li Vaš govor sličniji prvom, drugom ili trećem izgovoru?",
+    "image": "",
+    "voices": [],
+    "explanation": "Ako je Vaš govor najsličniji izgovoru 3, ponovno ste potvrdili da je Vaš naglasni sustav udarni, a ako je Vaš odgovor izgovor 1 ili 2, potvrdili ste da je Vaš naglasni sustav visinski ili miješani/prijelazni. Za detaljniju analizu Vašega naglasnog sutava potrebno je testirati i percepciju (izgovor), a to činimo naknadno, u aplikaciji Izgovaram.",
+    "type": "single",
+    "options": [
+     "Izgovor 1",
+     "Izgovor 2",
+     "Izgovor 3"
+    ],
+    "correct": null
+   }
+  ]
+ },
+ {
+  "legacyId": "kviz2",
+  "slug": "govorna-rijec",
+  "title": "Govorna riječ",
+  "description": "Klitike, granice govorne riječi i pomicanje naglaska na prednaglasnicu.",
+  "image": "/assets/images/Govorna_riječ.png",
+  "lessonPath": "/stosveznam/GovornaRijec",
+  "published": true,
+  "requiresLogin": true,
+  "instantFeedback": true,
+  "position": 1,
+  "questions": [
+   {
+    "id": "intro0",
+    "title": "Govorna riječ",
+    "prompt": "U ovome kvizu određujemo klitike i granice govorne riječi.",
+    "image": "/assets/images/kviz_govorna.png",
+    "voices": [],
+    "explanation": "",
+    "type": "intro",
+    "note": ""
+   },
+   {
+    "id": "q1",
+    "title": "Izgovorite sljedeću rečenicu naglas i odgonetnite s koliko ste je naglasaka izgovorili?",
+    "prompt": "Ne da mi se nositi kišobran u školu.",
+    "image": "",
+    "voices": [],
+    "explanation": "Rečenica se čita s četiri naglaska, tj. četiri su sloga istaknuta pri njezinu izgovoru: <b>Ne</b> da mi se <b>no</b>siti <b>ki</b>šobran u <b>ško</b>lu. Iz toga proizlazi da u govoru nije svaka pisana riječ naglašena.",
+    "type": "single",
+    "options": [
+     "4",
+     "6",
+     "8"
+    ],
+    "correct": "4"
+   },
+   {
+    "id": "q2",
+    "title": "",
+    "prompt": "Kako se nazivaju sve riječi bez naglaska?",
+    "image": "",
+    "voices": [],
+    "explanation": "Sve riječi bez naglaska nazivaju se klitike. One se dijele na enklitike (zanaglasnice) i proklitike (prednaglasnice).",
+    "type": "single",
+    "options": [
+     "klitike",
+     "enklitike",
+     "proklitike"
+    ],
+    "correct": "klitike"
+   },
+   {
+    "id": "q3",
+    "title": "",
+    "prompt": "Ispišite govorne riječi pazeći na položaj prednaglasnica (proklitika).",
+    "image": "",
+    "voices": [],
+    "explanation": "",
+    "type": "text",
+    "sentences": [
+     {
+      "prompt": "Sova sjedi na grani.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Gledaju ježa kraj puta.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Idem onamo umjesto njega.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Nije ispunio ni to.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Ne putujem na more sutra.",
+      "parts": 3,
+      "answers": []
+     }
+    ]
+   },
+   {
+    "id": "q4",
+    "title": "",
+    "prompt": "Ispišite govorne riječi pazeći na položaj zanaglasnica (enklitika).",
+    "image": "",
+    "voices": [],
+    "explanation": "",
+    "type": "text",
+    "sentences": [
+     {
+      "prompt": "Molim te, nemoj kasniti.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Nisam Vas još upoznao.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Čitao sam im knjigu navečer.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Spavao bih danas duže.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Hoćeš li kolač i za njega?",
+      "parts": 3,
+      "answers": []
+     }
+    ]
+   },
+   {
+    "id": "q5",
+    "title": "",
+    "prompt": "Ispišite govorne riječi s prednaglasnicama (proklitikama) i sa zanaglasnicama (enklitikama).",
+    "image": "",
+    "voices": [],
+    "explanation": "",
+    "type": "text",
+    "sentences": [
+     {
+      "prompt": "Pogledao me i nasmiješio se radosno.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Rekao je da stiže danas.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Reče da će doći rano.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Pitam, ali ne odgovara odmah.",
+      "parts": 3,
+      "answers": []
+     },
+     {
+      "prompt": "Ti i ja smo par.",
+      "parts": 3,
+      "answers": []
+     }
+    ]
+   },
+   {
+    "id": "q6",
+    "title": "",
+    "prompt": "Koje su rečenice pogrešno podijeljene na govorne riječi?",
+    "image": "",
+    "voices": [],
+    "explanation": "U rastavljanju riječi na nenaglasnice, klitike, važno je upamtiti da su prilozi naglasnice (kao, još) te da je negacija pomoćnih glagola naglasnica, tonička riječ (nisam, neću i sl.).",
+    "type": "multi",
+    "options": [
+     "Priča se | da puno | uči.",
+     "Ja | i ti, | kao | pas | i mačka.",
+     "On pa | ja.",
+     "Ne želim | još trčati | kraj mora.",
+     "Ne, | nije me | ni pozdravio.",
+     "I ja sam | pročitao.",
+     "Nije ju ni | pozdravila."
+    ],
+    "correct": [
+     "On pa | ja.",
+     "Ne želim | još trčati | kraj mora.",
+     "Nije ju ni | pozdravila."
+    ]
+   },
+   {
+    "id": "q7",
+    "title": "",
+    "prompt": "Odaberite kategorije riječi koje su najčešće prednaglasnice:",
+    "image": "",
+    "voices": [],
+    "explanation": "Sve nenaglasnice mogu biti naglašene kada želimo što istaknuti jer tada imaju rečenični naglasak (tj. pojačan izgovor u rečenici jer je ta riječ važna za razumijevanje poruke): Lì je čèstica. Àko ôn i nè bi dòšao, tí bì. Kàvu bèz šèćera, mòlìm. Enklitike su: ćû, ćêš, ćê/ćê, ćêmo, ćête, ćê/ćê.",
+    "type": "multi",
+    "options": [
+     "jednosložni prijedlozi",
+     "veznici",
+     "nenaglašeni oblici zamjenica",
+     "nenaglašeni oblici glagola biti i htjeti",
+     "<em>čestica ne</em>",
+     "<em>čestica li</em>"
+    ],
+    "correct": [
+     "jednosložni prijedlozi",
+     "veznici",
+     "<em>čestica ne</em>"
+    ]
+   },
+   {
+    "id": "q8",
+    "title": "",
+    "prompt": "Odaberite od ponuđenih riječi one koje mogu biti i naglasnice i nenaglasnice ovisno o kontekstu.",
+    "image": "",
+    "voices": [],
+    "explanation": "Neke se riječi mogu javiti i kao naglasnice (toničke) i kao nenaglasnice (atoničke) ovisno o kontekstu: joj – uzvik i zamjenica, sam – zamjenički pridjev i nenaglašeni oblik glagola biti, bih – samostalni aorist i pomoćni glagol u kondicionalu, mu – uzvik i zamjenica, mi – nominativ i dativ zamjenice, da i pa – kao veznik u nekim priručnicima je klitika, a u nekima nije, a može biti i čestica, ti – nominativ i dativ zamjenice, ne – čestica pojačanoga poricanja i čestica uz glagol za negaciju; je – može biti i naglasnica ako dolazi bez glavnoga glagola u 3. licu jednine.",
+    "type": "multi",
+    "options": [
+     "sunce",
+     "joj",
+     "sam",
+     "bih",
+     "li",
+     "miš",
+     "mu",
+     "ja",
+     "nj",
+     "mi",
+     "da",
+     "se",
+     "ti",
+     "rt",
+     "trava",
+     "uh",
+     "za",
+     "ću",
+     "ne",
+     "on",
+     "zar",
+     "ćeš",
+     "je",
+     "pa",
+     "kiša"
+    ],
+    "correct": [
+     "joj",
+     "sam",
+     "bih",
+     "mu",
+     "mi",
+     "da",
+     "ti",
+     "ne",
+     "je",
+     "pa"
+    ]
+   },
+   {
+    "id": "q9",
+    "title": "",
+    "prompt": "Razvrstajte nenaglasnice. U prvo polje upišite prednaglasnicu, a u drugo zanaglasnicu.",
+    "image": "",
+    "voices": [],
+    "explanation": "",
+    "type": "text",
+    "sentences": [
+     {
+      "prompt": "Samo je prošao kraj njih.",
+      "parts": 2,
+      "answers": []
+     },
+     {
+      "prompt": "Nisu ih našli u kući.",
+      "parts": 2,
+      "answers": []
+     },
+     {
+      "prompt": "Često smo u šumi.",
+      "parts": 2,
+      "answers": []
+     },
+     {
+      "prompt": "To je za tri dana.",
+      "parts": 2,
+      "answers": []
+     },
+     {
+      "prompt": "Ići će sa mnom.",
+      "parts": 2,
+      "answers": []
+     },
+     {
+      "prompt": "Razgovara sam sa sobom.",
+      "parts": 2,
+      "answers": []
+     }
+    ]
+   },
+   {
+    "id": "q10",
+    "title": "",
+    "prompt": "U kojem je primjeru svakog para naglasak pomaknut na proklitiku? (Poslušajte parove)",
+    "image": "",
+    "voices": [],
+    "explanation": "Naglasak je pomaknut na proklitiku u drugom primjeru svakog para.",
+    "type": "pairs",
+    "pairs": [
+     {
+      "label": "na more",
+      "a": "/audio/z11_a.wav",
+      "b": "/audio/z11_b.wav",
+      "correct": "b"
+     },
+     {
+      "label": "u grad",
+      "a": "/audio/z12_a.wav",
+      "b": "/audio/z12_b.wav",
+      "correct": "b"
+     },
+     {
+      "label": "na vlak",
+      "a": "/audio/z13_a.wav",
+      "b": "/audio/z13_b.wav",
+      "correct": "b"
+     },
+     {
+      "label": "u dvoje",
+      "a": "/audio/z14_a.wav",
+      "b": "/audio/z14_b.wav",
+      "correct": "b"
+     }
+    ]
+   },
+   {
+    "id": "q11",
+    "title": "",
+    "prompt": "U kojim se govornim riječima može ostvariti pomicanje naglaska?",
+    "image": "",
+    "voices": [],
+    "explanation": "U okviru govorne riječi pomiče se samo silazni naglasak.",
+    "type": "multi",
+    "options": [
+     "na ulici",
+     "u petak",
+     "za mene",
+     "na krovu",
+     "ne sjedim",
+     "ne sjedam"
+    ],
+    "correct": [
+     "na ulici",
+     "za mene",
+     "ne sjedam"
+    ]
+   },
+   {
+    "id": "q12",
+    "title": "",
+    "prompt": "Poslušajte izgovor s pomicanjem naglaska. Odredite koje je oslabljeno.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj izgovor",
+      "src": "/audio/1-5-2.wav"
+     }
+    ],
+    "explanation": "Oslabljeno je ono pomicanje kada se na proklitici ostvaruje uzlazni naglasak.",
+    "type": "single",
+    "options": [
+     "a) nà môre, ù gråd, nà vlåk, ù dvoje",
+     "b) ù kući, nè znâm, nì jå"
+    ],
+    "correct": "b) ù kući, nè znâm, nì jå"
+   },
+   {
+    "id": "q13",
+    "title": "",
+    "prompt": "Odredite gdje pomicanje naglaska nije obvezno u standardu.",
+    "image": "",
+    "voices": [],
+    "explanation": "U standardu je danas obvezno samo na negaciju glagola, u instrumentalu zamjenice ja s prijedlogom sa, zatim uz oblike nenaglašenih oblika zamjenica poput: prèdà me, ùzà te, ùzà se, pòdà nj; zá me, ná te, ná se, pò nj, zà nj.",
+    "type": "multi",
+    "options": [
+     "Idemo na vlak.",
+     "Stavi sve preda me.",
+     "Razgovara sam sa sobom.",
+     "Mislim da ga ne voli.",
+     "Pitali su za njih."
+    ],
+    "correct": [
+     "Idemo na vlak.",
+     "Pitali su za njih."
+    ]
+   }
+  ]
+ },
+ {
+  "legacyId": "kviz3",
+  "slug": "distribucijska-pravila",
+  "title": "Distribucijska pravila",
+  "description": "Raspodjelna pravila naglasaka u hrvatskome standardnom jeziku.",
+  "image": "/assets/images/distribucijska_pravila.png",
+  "lessonPath": "/stosveznam/Distribucijska",
+  "published": true,
+  "requiresLogin": true,
+  "instantFeedback": true,
+  "position": 2,
+  "questions": [
+   {
+    "id": "intro0",
+    "title": "Distribucijska pravila",
+    "prompt": "U ovom kvizu provjeravamo znanje o raspodjelnim pravilima naglasaka u hrvatskome standardnom jeziku.",
+    "image": "/assets/images/distribucijska_pravila.png",
+    "voices": [],
+    "explanation": "",
+    "type": "intro",
+    "note": ""
+   },
+   {
+    "id": "q1a",
+    "title": "",
+    "prompt": "Koji naglasak može biti na podcrtanom slogu u riječima: <u>slon</u>, <u>krov</u>, <u>vrat</u>?",
+    "image": "",
+    "voices": [],
+    "explanation": "Jednosložne riječi mogu imati samo silazne naglaske.",
+    "type": "single",
+    "options": [
+     "samo silazni",
+     "samo uzlazni",
+     "sva četiri naglaska"
+    ],
+    "correct": "samo silazni"
+   },
+   {
+    "id": "q1b",
+    "title": "",
+    "prompt": "Koji naglasak može biti na podcrtanom slogu u riječima: <u>ju</u>tro, <u>slo</u>ga, <u>ze</u>bra?",
+    "image": "",
+    "voices": [],
+    "explanation": "Na prvom slogu dvosložnih i višesložnih riječi mogu se naći sva četiri naglaska.",
+    "type": "single",
+    "options": [
+     "samo silazni",
+     "samo uzlazni",
+     "sva četiri naglaska"
+    ],
+    "correct": "sva četiri naglaska"
+   },
+   {
+    "id": "q1c",
+    "title": "",
+    "prompt": "Koji naglasak može biti na podcrtanom slogu u riječima: slo<u>bo</u>da, ti<u>ši</u>na, ja<u>či</u>na?",
+    "image": "",
+    "voices": [],
+    "explanation": "Na središnjemu slogu mogu biti samo uzlazni naglasci.",
+    "type": "single",
+    "options": [
+     "samo silazni",
+     "samo uzlazni",
+     "sva četiri naglaska"
+    ],
+    "correct": "samo uzlazni"
+   },
+   {
+    "id": "q1d",
+    "title": "",
+    "prompt": "Koji naglasak može biti na podcrtanom slogu u riječima: inter<u>vju</u>, doku<u>ment</u>?",
+    "image": "",
+    "voices": [],
+    "explanation": "Na zadnjem slogu mogu biti samo silazni naglasci.",
+    "type": "single",
+    "options": [
+     "samo silazni",
+     "samo uzlazni",
+     "sva četiri naglaska"
+    ],
+    "correct": "samo silazni"
+   },
+   {
+    "id": "q2",
+    "title": "",
+    "prompt": "Poslušajte izgovor sljedećih riječi s različitim mjestima istoga naglaska. Koji se naglasci ne nalaze na zadnjemu slogu?",
+    "image": "",
+    "voices": [
+     {
+      "label": "Klikni za izgovor",
+      "src": "/audio/1-3-2.wav"
+     }
+    ],
+    "explanation": "Uzlazni naglasci (kratkouzlazni i dugouzlazni) ne mogu biti na zadnjem slogu u riječi.",
+    "type": "single",
+    "options": [
+     "uzlazni",
+     "silazni"
+    ],
+    "correct": "uzlazni"
+   },
+   {
+    "id": "q3",
+    "title": "",
+    "prompt": "Odaberite riječi u kojima se silazni naglasak pojavljuje na nepočetnom slogu, a pripadaju standardnom jeziku (priručnici ih bilježe kao razgovorne).",
+    "image": "",
+    "voices": [],
+    "explanation": "Priručnici bilježe <i>dijamant</i>, <i>dirigent</i>, <i>akvarij</i> i <i>poljoprivreda</i> kao razgovorne likove standardnoga jezika sa silaznim naglaskom na nepočetnom slogu. Govornici koji često ostvaruju silazne naglaske na nepočetnom slogu, osobito u glagolima, najčešće su govornici koji dolaze iz zapadne i sjeverne regije.",
+    "type": "multi",
+    "options": [
+     "dijamȁnt",
+     "dirigȅnt",
+     "poglȅdaj",
+     "akvȃrij",
+     "poljoprȉvreda",
+     "prespȃvam"
+    ],
+    "correct": [
+     "dijamȁnt",
+     "dirigȅnt",
+     "akvȃrij",
+     "poljoprȉvreda"
+    ]
+   },
+   {
+    "id": "q4",
+    "title": "",
+    "prompt": "Hrvatski standardni naglasni sustav ima nekoliko temeljnih raspodjelnih (distribucijskih) pravila. Odaberite točne tvrdnje.",
+    "image": "",
+    "voices": [],
+    "explanation": "Točne su tvrdnje: <i>Uzlazni naglasci ne mogu biti na zadnjem slogu u riječi</i>. i <i>Slog iza naglaska može imati zanaglasnu dužinu</i>.",
+    "type": "multi",
+    "options": [
+     "a) Uzlazni naglasci ne mogu biti na zadnjem slogu u riječi.",
+     "b) Silazni naglasci ne mogu biti na zadnjem slogu u riječi.",
+     "c) Slog ispred naglaska može imati prednaglasnu dužinu.",
+     "d) Jednosložne riječi imaju samo uzlazne naglaske.",
+     "e) Slog iza naglaska može imati zanaglasnu dužinu."
+    ],
+    "correct": [
+     "a) Uzlazni naglasci ne mogu biti na zadnjem slogu u riječi.",
+     "e) Slog iza naglaska može imati zanaglasnu dužinu."
+    ]
+   }
+  ]
+ },
+ {
+  "legacyId": "kviz4",
+  "slug": "naglasni-inventar",
+  "title": "Naglasni inventar",
+  "description": "Četiri naglaska, zanaglasna dužina, znakovlje i IPA zapis.",
+  "image": "/assets/images/mjesto.png",
+  "lessonPath": "/stosveznam/Inventar",
+  "published": true,
+  "requiresLogin": true,
+  "instantFeedback": true,
+  "position": 3,
+  "questions": [
+   {
+    "id": "intro0",
+    "title": "Naglasni inventar",
+    "prompt": "U ovom kvizu provjeravamo znanje o naglasnom inventaru hrvatskoga standardnog jezika.",
+    "image": "/assets/images/inventar_kviz1.png",
+    "voices": [],
+    "explanation": "",
+    "type": "intro",
+    "note": ""
+   },
+   {
+    "id": "q1",
+    "title": "",
+    "prompt": "Od ponuđenih riječi odaberite onu koja ima kratki naglasak.",
+    "image": "",
+    "voices": [
+     {
+      "label": "máčak",
+      "src": "/audio/z10_a.wav"
+     },
+     {
+      "label": "mȁčka",
+      "src": "/audio/z10_b.wav"
+     },
+     {
+      "label": "mājka",
+      "src": "/audio/z10_c.wav"
+     },
+     {
+      "label": "măndărínă",
+      "src": "/audio/z10_d.wav"
+     }
+    ],
+    "explanation": "Točan odgovor je mȁčka. Kratki naglasak je kratkosilazni (ȁ).",
+    "type": "single",
+    "options": [
+     "máčak",
+     "mȁčka",
+     "mājka",
+     "măndărínă"
+    ],
+    "correct": "mȁčka"
+   },
+   {
+    "id": "q2a",
+    "title": "",
+    "prompt": "Koji naglasak ima riječ kȉša?",
+    "image": "",
+    "voices": [],
+    "explanation": "Kȉša ima kratkosilazni naglasak.",
+    "type": "single",
+    "options": [
+     "kratkosilazni",
+     "dugosilazni",
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "kratkosilazni"
+   },
+   {
+    "id": "q2b",
+    "title": "",
+    "prompt": "Koji naglasak ima riječ sȗnce?",
+    "image": "",
+    "voices": [],
+    "explanation": "Sȗnce ima dugosilazni naglasak.",
+    "type": "single",
+    "options": [
+     "kratkosilazni",
+     "dugosilazni",
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "dugosilazni"
+   },
+   {
+    "id": "q2c",
+    "title": "",
+    "prompt": "Koji naglasak ima riječ tráva?",
+    "image": "",
+    "voices": [],
+    "explanation": "Tráva ima dugouzlazni naglasak.",
+    "type": "single",
+    "options": [
+     "kratkosilazni",
+     "dugosilazni",
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "dugouzlazni"
+   },
+   {
+    "id": "q2d",
+    "title": "",
+    "prompt": "Koji naglasak ima riječ ròsa?",
+    "image": "",
+    "voices": [],
+    "explanation": "Ròsa ima kratkouzlazni naglasak.",
+    "type": "single",
+    "options": [
+     "kratkosilazni",
+     "dugosilazni",
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "kratkouzlazni"
+   },
+   {
+    "id": "q3a",
+    "title": "",
+    "prompt": "Koji znak označava kratkosilazni naglasak?",
+    "image": "",
+    "voices": [],
+    "explanation": "Kratkosilazni naglasak se označava znakom ȁ.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "ȁ"
+   },
+   {
+    "id": "q3b",
+    "title": "",
+    "prompt": "Koji znak označava udarni naglasak?",
+    "image": "",
+    "voices": [],
+    "explanation": "Udarni naglasak se označava znakom a̍.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "a̍"
+   },
+   {
+    "id": "q3c",
+    "title": "",
+    "prompt": "Koji znak označava dugosilazni naglasak?",
+    "image": "",
+    "voices": [],
+    "explanation": "Dugosilazni naglasak se označava znakom ȃ.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "ȃ"
+   },
+   {
+    "id": "q3d",
+    "title": "",
+    "prompt": "Koji znak označava dugouzlazni naglasak?",
+    "image": "",
+    "voices": [],
+    "explanation": "Dugouzlazni naglasak se označava znakom á.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "á"
+   },
+   {
+    "id": "q3e",
+    "title": "",
+    "prompt": "Koji znak označava kratkouzlazni naglasak?",
+    "image": "",
+    "voices": [],
+    "explanation": "Kratkouzlazni naglasak se označava znakom à.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "à"
+   },
+   {
+    "id": "q3f",
+    "title": "",
+    "prompt": "Koji znak označava akut?",
+    "image": "",
+    "voices": [],
+    "explanation": "Akut se označava znakom ã.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "ã"
+   },
+   {
+    "id": "q3g",
+    "title": "",
+    "prompt": "Koji znak označava kračinu?",
+    "image": "",
+    "voices": [],
+    "explanation": "Kračina se označava znakom ă.",
+    "type": "single",
+    "options": [
+     "ȁ",
+     "ȃ",
+     "à",
+     "á",
+     "a̍",
+     "ã",
+     "ă"
+    ],
+    "correct": "ă"
+   },
+   {
+    "id": "q4_masta",
+    "title": "",
+    "prompt": "Koji je točan IPA zapis za riječ mȁšta?",
+    "image": "",
+    "voices": [],
+    "explanation": "IPA zapis za mȁšta je mâ:šta.",
+    "type": "single",
+    "options": [
+     "mȁšta",
+     "mâšta",
+     "măšta",
+     "mâ:šta",
+     "mă:šta"
+    ],
+    "correct": "mâ:šta"
+   },
+   {
+    "id": "q4_vatra",
+    "title": "",
+    "prompt": "Koji je točan IPA zapis za riječ vȁtra?",
+    "image": "",
+    "voices": [],
+    "explanation": "IPA zapis za vȁtra je vâ:tra.",
+    "type": "single",
+    "options": [
+     "vȁtra",
+     "vâtra",
+     "vătra",
+     "vâ:tra",
+     "vă:tra"
+    ],
+    "correct": "vâ:tra"
+   },
+   {
+    "id": "q4_lava",
+    "title": "",
+    "prompt": "Koji je točan IPA zapis za riječ láva?",
+    "image": "",
+    "voices": [],
+    "explanation": "IPA zapis za láva je lâ:va.",
+    "type": "single",
+    "options": [
+     "láva",
+     "lâva",
+     "lăva",
+     "lâ:va",
+     "lă:va"
+    ],
+    "correct": "lâ:va"
+   },
+   {
+    "id": "q4_bajka",
+    "title": "",
+    "prompt": "Koji je točan IPA zapis za riječ bȃjka?",
+    "image": "",
+    "voices": [],
+    "explanation": "IPA zapis za bȃjka je bâ:jka.",
+    "type": "single",
+    "options": [
+     "bȃjka",
+     "bâjka",
+     "băjka",
+     "bâ:jka",
+     "bă:jka"
+    ],
+    "correct": "bâ:jka"
+   },
+   {
+    "id": "q5",
+    "title": "",
+    "prompt": "Koje su riječi, prema kretanju tona, izgovorene uzlaznim naglascima? (vidi sliku)",
+    "image": "/assets/images/Ton.png",
+    "voices": [],
+    "explanation": "Glava i danas izgovorene su uzlaznim naglascima.",
+    "type": "multi",
+    "options": [
+     "more",
+     "glava",
+     "dobar",
+     "danas"
+    ],
+    "correct": [
+     "glava",
+     "danas"
+    ]
+   },
+   {
+    "id": "q6",
+    "title": "",
+    "prompt": "Koje su riječi izgovorene dugim naglascima? (vidi sliku)",
+    "image": "/assets/images/Ton.png",
+    "voices": [],
+    "explanation": "More i glava izgovorene su dugim naglascima.",
+    "type": "multi",
+    "options": [
+     "more",
+     "glava",
+     "dobar",
+     "danas"
+    ],
+    "correct": [
+     "more",
+     "glava"
+    ]
+   },
+   {
+    "id": "q7a",
+    "title": "",
+    "prompt": "Kako je naglašena riječ čovjek na Hrvatskome jezičnom portalu (HJP)?",
+    "image": "",
+    "voices": [],
+    "explanation": "HJP bilježi čȍvjek (silazni naglasak).",
+    "type": "single",
+    "options": [
+     "čȍvjek",
+     "čòvjek"
+    ],
+    "correct": "čȍvjek"
+   },
+   {
+    "id": "q7b",
+    "title": "",
+    "prompt": "Kako je naglašena riječ čovjek u Školskome rječniku hrvatskoga jezika (ŠRHJ)?",
+    "image": "",
+    "voices": [],
+    "explanation": "ŠRHJ bilježi čòvjek (uzlazni naglasak). Danas je uzusno i normativno čòvjek. U različitim priručnicima možete pronaći različite leksičke naglaske riječi, no to nije neobična pojava jer se uzimaju u obzir i uzusni naglasci ili oni koji su u određenome vremenu smatrani sustavnijima.",
+    "type": "single",
+    "options": [
+     "čȍvjek",
+     "čòvjek"
+    ],
+    "correct": "čòvjek"
+   }
+  ]
+ },
+ {
+  "legacyId": "kviz5",
+  "slug": "naglasci-u-paradigmi",
+  "title": "Naglasci u paradigmi",
+  "description": "Promjenljivi i nepromjenljivi naglasni tipovi, metatonija i hiperkorekcija.",
+  "image": "/assets/images/naglasci_u_paradigmi.png",
+  "lessonPath": "/stosveznam/NaglasciUParadigmi",
+  "published": true,
+  "requiresLogin": true,
+  "instantFeedback": true,
+  "position": 4,
+  "questions": [
+   {
+    "id": "intro0",
+    "title": "Naglasci u paradigmi",
+    "prompt": "U ovom kvizu provjeravamo znanje o naglasnim promjenama u paradigmi hrvatskoga standardnog jezika.",
+    "image": "",
+    "voices": [],
+    "explanation": "",
+    "type": "intro",
+    "note": ""
+   },
+   {
+    "id": "q1",
+    "title": "",
+    "prompt": "Što se promijenilo u naglasku u deklinaciji imenice stȏl – stòla – stòlovi?",
+    "image": "",
+    "voices": [],
+    "explanation": "U paradigmi stȏl – stòla – stòlovi mijenja se i ton (silazni → uzlazni) i trajanje (dugi → kratki), dakle ton i trajanje zajedno.",
+    "type": "single",
+    "options": [
+     "ton",
+     "trajanje",
+     "ton i trajanje",
+     "mjesto"
+    ],
+    "correct": "ton i trajanje"
+   },
+   {
+    "id": "q2",
+    "title": "",
+    "prompt": "Poslušajte izgovor imenice <i>vrijeme</i>, usporedite znakovlje u oblicima te odredite što se promijenilo u paradigmi.<br><br><i>Mislim na vrijéme. Nemam vrȅmena. Druga su vremèna.</i>",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj.",
+      "src": "/audio/1-6-1.wav.wav"
+     }
+    ],
+    "explanation": "U paradigmi imenice <i>vrijeme</i> mijenja se mjesto naglaska, ton i trajanje — dakle sve tri sastavnice naglaska.",
+    "type": "single",
+    "options": [
+     "ton i trajanje",
+     "mjesto i trajanje",
+     "mjesto, ton i trajanje"
+    ],
+    "correct": "mjesto, ton i trajanje"
+   },
+   {
+    "id": "q3_audio",
+    "title": "",
+    "prompt": "Poslušajte imenice <i>novac</i> i <i>ljubav</i> u različitim oblicima.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj: novac, ljubav",
+      "src": "/audio/1-6-2.wav.wav"
+     }
+    ],
+    "explanation": "",
+    "type": "listen"
+   },
+   {
+    "id": "q3a",
+    "title": "",
+    "prompt": "Kojemu tipu pripada imenica <i>novac</i>?",
+    "image": "",
+    "voices": [],
+    "explanation": "<i>nòvac</i> – G jd. <i>nóvca</i> – N mn. <i>nȏvci</i> – G mn. <i>nȍvācā</i>",
+    "type": "single",
+    "options": [
+     "promjenljivi tip",
+     "nepromjenljivi tip"
+    ],
+    "correct": "promjenljivi tip"
+   },
+   {
+    "id": "q3b",
+    "title": "",
+    "prompt": "Kojemu tipu pripada imenica <i>ljubav</i>?",
+    "image": "",
+    "voices": [],
+    "explanation": "<i>ljúbav</i> – G <i>ljúbavi</i> – V <i>ljúbavi</i> – N mn. <i>ljúbavi</i>",
+    "type": "single",
+    "options": [
+     "promjenljivi tip",
+     "nepromjenljivi tip"
+    ],
+    "correct": "nepromjenljivi tip"
+   },
+   {
+    "id": "q4",
+    "title": "",
+    "prompt": "Poslušajte izgovor rečenica i ispišite riječi za koje smatrate da su izgovorene s hiperkorektnim naglaskom.",
+    "image": "",
+    "voices": [
+     {
+      "label": "Poslušaj izgovor rečenica",
+      "src": "/audio/1-6-3.wav.wav"
+     }
+    ],
+    "explanation": "Hiperkorektni naglasci najčešće nastaju na korpusu glagola kod onih govornika koji nisu potpuno svladali standardnu normu pa analogijom pomiču i uzlazne naglaske u paradigmi. Takvi se ostvaraji smatraju pogreškom. Hiperkorektno su izgovorene ove riječi: <i>otvoriti</i>, <i>zapuhao</i>, <i>nasukao</i>, <i>zanimala</i>.",
+    "type": "text",
+    "sentences": [
+     {
+      "prompt": "a) Nemoj mu otvoriti vrata.",
+      "parts": 1,
+      "answers": [
+       "otvoriti"
+      ]
+     },
+     {
+      "prompt": "b) Zapuhao je snažan vjetar.",
+      "parts": 1,
+      "answers": [
+       "zapuhao"
+      ]
+     },
+     {
+      "prompt": "c) Brod se nasukao na stijene.",
+      "parts": 1,
+      "answers": [
+       "nasukao"
+      ]
+     },
+     {
+      "prompt": "d) Nije nas zanimala povijest.",
+      "parts": 1,
+      "answers": [
+       "zanimala"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "q5",
+    "title": "",
+    "prompt": "U kojim se oblicima glagola može ostvariti pomicanje naglaska dodavanjem prefiksa?",
+    "image": "",
+    "voices": [],
+    "explanation": "Na prefiks se pomiču samo silazni naglasci — dugosilazni (iza kojega ostaje zanaglasna dužina) i kratkosilazni. To su oblici <i>pȋšēm</i> i <i>pȋsan</i>.",
+    "type": "multi",
+    "options": [
+     "pȋšēm",
+     "písati",
+     "píši",
+     "písao",
+     "pȋsan"
+    ],
+    "correct": [
+     "pȋšēm",
+     "pȋsan"
+    ]
+   },
+   {
+    "id": "q6",
+    "title": "",
+    "prompt": "Prema pravilu metatonije odredite koji se naglasak ostvaruje na prethodnom slogu u riječima <i>asistȅnt</i> i <i>dekȃn</i>?",
+    "image": "",
+    "voices": [],
+    "explanation": "Prema pravilu metatonije na prethodnom slogu ostvaruje se kratkouzlazni naglasak (<i>asìstent</i>, <i>dèkān</i>).",
+    "type": "single",
+    "options": [
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "kratkouzlazni"
+   },
+   {
+    "id": "q7",
+    "title": "",
+    "prompt": "Prema pravilu metatonije odredite koji se naglasak ostvaruje pomicanjem na mjesto prednaglasne dužine u riječima <i>trāvȁ</i> i <i>rūkȁ</i>?",
+    "image": "",
+    "voices": [],
+    "explanation": "Pomicanjem na mjesto prednaglasne dužine ostvaruje se dugouzlazni naglasak (<i>tráva</i>, <i>rúka</i>).",
+    "type": "single",
+    "options": [
+     "kratkouzlazni",
+     "dugouzlazni"
+    ],
+    "correct": "dugouzlazni"
+   },
+   {
+    "id": "q8",
+    "title": "",
+    "prompt": "U kojim riječima ostaje zanaglasna dužina pomicanjem silaznih naglasaka?",
+    "image": "",
+    "voices": [],
+    "explanation": "Zanaglasna dužina ostaje pri pomicanju dugosilaznog naglaska — <i>dekȃn</i> → <i>dèkān</i>, <i>kolȃč</i> → <i>kòlāč</i>. Iza kratkosilaznih naglasaka ne ostaje dužina.",
+    "type": "multi",
+    "options": [
+     "asistȅnt",
+     "dekȃn",
+     "kolȃč",
+     "minȉstar",
+     "naprȁviti"
+    ],
+    "correct": [
+     "dekȃn",
+     "kolȃč"
+    ]
+   }
+  ]
+ }
+]
