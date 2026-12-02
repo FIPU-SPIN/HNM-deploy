@@ -49,6 +49,9 @@ grep -q '^BACKEND_URL=' "$FRONT_ENV" || echo "BACKEND_URL=http://127.0.0.1:${BAC
 if changed frontend/package.json frontend/package-lock.json || [ ! -d frontend/node_modules ]; then
   (cd frontend && npm ci)
 fi
+# Turbopack keeps a build cache in .next/cache that can replay old errors (e.g. a native
+# module that was missing on an earlier run), so always build from a clean cache.
+rm -rf frontend/.next/cache
 (cd frontend && npm run build)
 
 systemctl --user restart naglasci-backend naglasci-frontend
