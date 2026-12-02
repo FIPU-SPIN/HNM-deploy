@@ -43,6 +43,8 @@ const nextConfig: NextConfig = {
       // Keep old links from naglasci.unipu.hr working.
       ...Object.entries(LEGACY_QUIZZES).map(([from, to]) => ({ source: `/${from}`, destination: `/kviz/${to}`, permanent: true })),
       { source: "/prijava", destination: "/login", permanent: true },
+      // old admin sign-in page of the original frontend
+      { source: "/admin/login", destination: "/login?next=/admin", permanent: true },
       { source: "/kviz", destination: "/kvizovi", permanent: false },
       { source: "/registracija", destination: "/register", permanent: true },
     ];

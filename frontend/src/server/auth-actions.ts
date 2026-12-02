@@ -13,8 +13,9 @@ function safeNext(next: FormDataEntryValue | null) {
   return n.startsWith("/") && !n.startsWith("//") ? n : "/";
 }
 
+// Admins of the original site signed in with a username, so accept either.
 const loginSchema = z.object({
-  email: z.string().trim().toLowerCase().email("Neispravna e-adresa"),
+  email: z.string().trim().min(1, "Upišite e-adresu ili korisničko ime").max(200),
   password: z.string().min(1, "Upišite lozinku"),
 });
 

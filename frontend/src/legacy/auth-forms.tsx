@@ -13,7 +13,7 @@ export function LoginForm({ next }: { next: string }) {
       <form className="login-card" action={action}>
         <h2>Prijava</h2>
         <input type="hidden" name="next" value={next} />
-        <input type="email" name="email" placeholder="Email" defaultValue={state?.fields?.email} autoComplete="email" required />
+        <input type="text" name="email" placeholder="Email ili korisničko ime" defaultValue={state?.fields?.email} autoComplete="username" autoCapitalize="none" spellCheck={false} required />
         <input type="password" name="password" placeholder="Lozinka" autoComplete="current-password" required />
         {state?.error && <p className="error-text">{state.error}</p>}
         <button type="submit" disabled={pending}>
