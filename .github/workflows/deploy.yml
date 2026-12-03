@@ -16,6 +16,10 @@ jobs:
     if: github.repository == 'FIPU-SPIN/HNM-deploy'
     steps:
       - name: Deploy
+        env:
+          # Repository variable (Settings → Secrets and variables → Actions → Variables):
+          # comma separated e-mails of registered users that should be administrators.
+          ADMIN_EMAILS: ${{ vars.ADMIN_EMAILS }}
         run: |
           cd "$HOME/HNM-deploy"
           git fetch --quiet origin main

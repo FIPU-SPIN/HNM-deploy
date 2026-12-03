@@ -34,7 +34,7 @@ export async function QuizCta({ lessonPath, text }: { lessonPath: string; text?:
           </Link>
         );
       })}
-      {needsLogin && (
+      {needsLogin && !user && (
         <>
           <br />
           <br />

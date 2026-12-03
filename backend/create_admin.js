@@ -16,9 +16,13 @@ async function createAdmin() {
     console.log('Baza:     ', mongoose.connection.name);
     console.log('Kolekcija:', Admin.collection.name);
 
-    const username = process.env.ADMIN_USERNAME || 'ADMINSUPERADMIN';
-    const email = process.env.ADMIN_EMAIL || 'superADMIN@admin.com';
-    const password = process.env.ADMIN_PASSWORD || 'TajnaLozinkaZaAdmina';
+    // No defaults: this repository is public, so credentials must come from the environment.
+    const username = process.env.ADMIN_USERNAME;
+    const email = process.env.ADMIN_EMAIL;
+    const password = process.env.ADMIN_PASSWORD;
+    if (!username || !email || !password) {
+      throw new Error('Postavi ADMIN_USERNAME, ADMIN_EMAIL i ADMIN_PASSWORD (u .env ili okruženju).');
+    }
 
     const existing = await Admin.findOne({ $or: [{ username }, { email }] });
 

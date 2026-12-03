@@ -5,7 +5,9 @@ import { z } from "zod";
 import { createSession, destroySession } from "@/lib/auth";
 import { backend } from "./data";
 
-export type AuthState = { error?: string; fields?: Record<string, string> } | undefined;
+export type AuthState =
+  | { error?: string; fields?: Record<string, string>; success?: { title: string; text: string; redirectTo: string } }
+  | undefined;
 
 function safeNext(next: FormDataEntryValue | null) {
   const n = typeof next === "string" ? next : "/";
@@ -13,8 +15,9 @@ function safeNext(next: FormDataEntryValue | null) {
   return n.startsWith("/") && !n.startsWith("//") ? n : "/";
 }
 
+// Admins of the original site signed in with a username, so accept either.
 const loginSchema = z.object({
-  email: z.string().trim().toLowerCase().email("Neispravna e-adresa"),
+  email: z.string().trim().min(1, "Upišite e-adresu ili korisničko ime").max(200),
   password: z.string().min(1, "Upišite lozinku"),
 });
 
@@ -25,7 +28,8 @@ export async function loginAction(_prev: AuthState, formData: FormData): Promise
   const res = await (await backend()).login(parsed.data.email, parsed.data.password);
   if (!res.ok) return { error: res.error, fields };
   await createSession(res.token);
-  redirect(safeNext(formData.get("next")));
+  // Like the original site: confirm in a modal, the form then navigates to `next`.
+  return { success: { title: "Uspješna prijava!", text: "Dobrodošao natrag.", redirectTo: safeNext(formData.get("next")) } };
 }
 
 const registerSchema = z
@@ -44,7 +48,7 @@ export async function registerAction(_prev: AuthState, formData: FormData): Prom
   const res = await (await backend()).register(parsed.data.name, parsed.data.email, parsed.data.password);
   if (!res.ok) return { error: res.error, fields };
   await createSession(res.token);
-  redirect(safeNext(formData.get("next")));
+  return { success: { title: "Uspješna registracija!", text: "Tvoj račun je izrađen i prijavljen si.", redirectTo: safeNext(formData.get("next")) } };
 }
 
 export async function logoutAction() {

@@ -91,3 +91,22 @@ and collections are unchanged.
 Collections: `quizzes` (quiz + questions), `quizattempts` (results). Seed with `npm run seed:v2`
 (imports the 5 quizzes from `seeds/v2-quizzes.json`, existing slugs are kept, and creates the admin
 from `ADMIN_EMAIL` / `ADMIN_PASSWORD` in `.env`).
+
+## Administratori (bez pristupa serveru)
+
+Admini su zapisi u kolekciji `admins` (odvojeno od `users`). Prijava je na `/login`
+e-adresom ili korisničkim imenom, admin sučelje na `/admin`.
+
+**Novi admin preko GitHuba:**
+1. Osoba se registrira na `/register`.
+2. U repozitoriju: *Settings → Secrets and variables → Actions → Variables* dodaj ili uredi
+   varijablu `ADMIN_EMAILS` (e-adrese odvojene zarezom), ili:
+   `gh variable set ADMIN_EMAILS --repo FIPU-SPIN/HNM-deploy --body "ime@unipu.hr,drugi@unipu.hr"`
+3. Pokreni deploy (*Actions → Deploy to naglasci.unipu.hr → Run workflow*) ili pričekaj sljedeći push.
+
+`npm run seed:v2` (pokreće ga svaki deploy) za svaku e-adresu iz `ADMIN_EMAILS` stvori admina s
+istom lozinkom kao korisnički račun; lozinke nikad ne idu u GitHub. Dok je e-adresa u varijabli,
+svaki deploy je ponovno postavlja za admina – za trajno uklanjanje makni je iz varijable i
+promijeni ulogu u `/admin/korisnici`.
+
+Postojeći admin može i sam dodijeliti ulogu drugima u `/admin/korisnici`.
