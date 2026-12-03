@@ -4,6 +4,25 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { loginAction, registerAction, type AuthState } from "@/server/auth-actions";
 
+
+/** Success modal markup from the original login/register components. */
+function SuccessModal({ success }: { success: NonNullable<NonNullable<AuthState>["success"]> }) {
+  // full navigation so the menu (login/logout icon) and, for /admin, the other root layout load fresh
+  const go = () => window.location.assign(success.redirectTo);
+  return (
+    <div className="modal-overlay" onClick={go}>
+      <div className="modal" onClick={(e) => e.stopPropagation()}>
+        <span className="modal-icon">✅</span>
+        <h3 className="modal-title">{success.title}</h3>
+        <p className="modal-text">{success.text}</p>
+        <button className="modal-button" onClick={go} autoFocus>
+          U redu
+        </button>
+      </div>
+    </div>
+  );
+}
+
 /** Original login card markup, submitting to the new server-side session auth. */
 export function LoginForm({ next }: { next: string }) {
   const [state, action, pending] = useActionState<AuthState, FormData>(loginAction, undefined);
@@ -23,6 +42,7 @@ export function LoginForm({ next }: { next: string }) {
           Nemaš račun? <Link href={`/register${q}`}>Izradi račun</Link>
         </p>
       </form>
+      {state?.success && <SuccessModal success={state.success} />}
     </div>
   );
 }
@@ -55,6 +75,7 @@ export function RegisterForm({ next }: { next: string }) {
           Već imaš račun? <Link href={`/login${q}`}>Prijavi se</Link>
         </p>
       </form>
+      {state?.success && <SuccessModal success={state.success} />}
     </div>
   );
 }

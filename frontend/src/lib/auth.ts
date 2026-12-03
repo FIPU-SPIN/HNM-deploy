@@ -38,7 +38,7 @@ export async function requireUser(next = "/") {
 export async function requireAdmin() {
   const user = await getCurrentUser();
   if (!user) redirect("/login?next=/admin");
-  if (user.role !== "admin") redirect("/");
+  if (user.role !== "admin") redirect("/nemate-pristup");
   return user;
 }
 

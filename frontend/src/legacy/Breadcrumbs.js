@@ -27,6 +27,9 @@ export default function Breadcrumbs() {
   Rezultati: "Rezultati",
   tim: "Tim",
   "naglasci-zanaglasna-duzina": "Naglasci i zanaglasna dužina",
+  "nemate-pristup": "Nemate pristup",
+  kvizovi: "Kvizovi",
+  kviz: "Kviz",
 };
   
     return {
