@@ -5,13 +5,14 @@
 //
 // Quizzes whose slug already exists are left alone, so edits made in the admin
 // are never overwritten. Set ADMIN_EMAIL + ADMIN_PASSWORD (and optionally
-// ADMIN_USERNAME) in .env to create an admin if none with that e-mail exists.
+// ADMIN_USERNAME) in .env to create an admin if none with that e-mail exists,
+// and/or ADMIN_EMAILS to promote already registered users (see below).
 require("dotenv").config();
 const fs = require("fs");
 const path = require("path");
 const bcrypt = require("bcrypt");
 const mongoose = require("mongoose");
-const { Admin } = require("../mongoose-models");
+const { Admin, User } = require("../mongoose-models");
 const { Quiz } = require("../v2/models");
 const { validateQuiz, pickQuiz } = require("../v2/validate");
 
@@ -41,6 +42,29 @@ async function run() {
       console.log(`Admin ${email} kreiran.`);
     }
   }
+  // ADMIN_EMAILS (comma separated, e.g. from the GitHub repository variable passed in by
+  // .github/workflows/deploy.yml): registered users with these e-mails become admins.
+  // The admin keeps the user's own password (its hash is copied), so no password is needed.
+  const promote = (process.env.ADMIN_EMAILS || "")
+    .split(/[,\s]+/)
+    .map((e) => e.toLowerCase().trim())
+    .filter(Boolean);
+  for (const e of promote) {
+    if (await Admin.exists({ email: e })) {
+      console.log(`Admin ${e} već postoji.`);
+      continue;
+    }
+    const user = await User.findOne({ email: e }).lean();
+    if (!user) {
+      console.log(`ADMIN_EMAILS: korisnik ${e} ne postoji – neka se prvo registrira na /register.`);
+      continue;
+    }
+    let username = e;
+    for (let i = 2; await Admin.exists({ username }); i++) username = `${e}-${i}`;
+    await Admin.collection.insertOne({ username, email: e, password: user.password, role: "admin", createdAt: new Date(), updatedAt: new Date() });
+    console.log(`ADMIN_EMAILS: ${e} je sada administrator.`);
+  }
+
   await mongoose.disconnect();
 }
 
