@@ -1,5 +1,5 @@
 import "server-only";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { cache } from "react";
 import { backend, type SessionUser } from "@/server/data";
@@ -8,11 +8,24 @@ import { SESSION_COOKIE, SESSION_MAX_AGE } from "./session-cookie";
 export type { SessionUser };
 
 /** Stores the token issued by the active backend (our JWT locally, the Express JWT otherwise). */
+/**
+ * Whether the browser reached us over HTTPS. A `Secure` cookie sent over plain HTTP is
+ * silently dropped by the browser (naglasci.unipu.hr is served over HTTP), so the flag must
+ * follow the real protocol. COOKIE_SECURE=true|false overrides the detection.
+ */
+async function isHttps() {
+  if (process.env.COOKIE_SECURE) return process.env.COOKIE_SECURE === "true";
+  const h = await headers();
+  const proto = h.get("x-forwarded-proto");
+  if (proto) return proto.split(",")[0].trim() === "https";
+  return (h.get("origin") ?? h.get("referer") ?? "").startsWith("https://");
+}
+
 export async function createSession(token: string) {
   (await cookies()).set(SESSION_COOKIE, token, {
     httpOnly: true,
     sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
+    secure: await isHttps(),
     path: "/",
     maxAge: SESSION_MAX_AGE,
   });
