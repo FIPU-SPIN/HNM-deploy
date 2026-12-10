@@ -10,7 +10,15 @@ export default function RezultatiPage() {
         <h2 className="podnaslov">Izlaganja na znanstvenim skupovima</h2>
 
         <div className="rad-citat">
-        Martinović, Blaženka. 2026. „Croatian Accents Online”, <i>6th DARIAH-HR: International Conference Digital Humanities & Heritage</i>, Pula, 7.–9. listopada 2026. (poster: https://dhh.dariah.hr/2026/posters/).
+          Horga, Damir; Vlašić Duić, Jelena. 2026. „Petar Skok i Petar Guberina: znanstveni kontinuitet”, 5. međunarodni frankofonski znanstveni skup <i>Francontraste 2026</i>, Zagreb, 26. – 28. studenoga 2026.
+        </div>
+
+        <div className="rad-citat">
+          Martinović, Blaženka. 2026. „Hrvatski naglasci na mreži”, 4. simpozij o bosanskom jeziku, Institut za jezik Univerziteta u Sarajevu, Sarajevo, 12. – 13. studenoga 2026.
+        </div>
+
+        <div className="rad-citat">
+        Martinović, Blaženka. 2026. „Croatian Accents Online”, <i>6th DARIAH-HR: International Conference Digital Humanities & Heritage</i>, Pula, 7. – 9. listopada 2026. (poster: https://dhh.dariah.hr/2026/posters/).
         </div>
       
         <div className="rad-citat">
